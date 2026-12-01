@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshika's Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5fc;
+            color: #333;
+        }
+        header {
+            background-color: #263c75;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        nav {
+            background-color: #172554;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #263c75;
+        }
+
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+        .projects {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: #e3eaff;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 180px;
+        }
+        input, textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+        button {
+            background-color: #263c75;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="https://placehold.co/120x120/263c75/ffffff?text=JK"
+             alt="Portfolio profile placeholder with JK initials">
+        <h1>Hi, I'm Joshika</h1>
+        <p>Third-Year Computer Science and Data Science Student</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Joshika, a third-year Computer Science and Data Science
+            student. I am interested in programming, technology and learning
+            new skills. I enjoy solving problems and working with a team.
+        </p>
+    </section>
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Problem Solving</li>
+            <li>Communication</li>
+            <li>Teamwork</li>
+        </ul>
+    </section>
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>A personal website created using HTML and CSS.</p>
+            </div>
+            <div class="card">
+                <h3>Python Calculator</h3>
+                <p>A simple calculator that performs basic arithmetic operations.</p>
+            </div>
+
+            <div class="card">
+                <h3>Student Management System</h3>
+                <p>A project to manage student details and information.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" rows="5"
+                placeholder="Enter your message" required></textarea>
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2026 Joshika | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
